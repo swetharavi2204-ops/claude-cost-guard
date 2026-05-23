@@ -1,0 +1,51 @@
+{
+  "name": "claude-cost-guard",
+  "version": "0.1.0",
+  "description": "One chokepoint for the Anthropic SDK that enforces per-purpose token budgets, validates prompt-cache breakpoints, and reports the cost of every Claude call.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "anthropic",
+    "claude",
+    "llm",
+    "cost",
+    "budget",
+    "token",
+    "prompt-caching",
+    "telemetry",
+    "ai"
+  ],
+  "author": "Bala P",
+  "license": "MIT",
+  "peerDependencies": {
+    "@anthropic-ai/sdk": ">=0.30.0"
+  },
+  "peerDependenciesMeta": {
+    "@anthropic-ai/sdk": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
